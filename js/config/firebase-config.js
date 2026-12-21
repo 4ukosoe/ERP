@@ -5,12 +5,12 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-aut
 export const USE_FIREBASE = true;
 
 export const firebaseConfig = {
-  apiKey: "AIzaSyB4tfOSoM-Pz1MKeNlFjZXRfCqeqHt1U7A",
-  authDomain: "shops-list-4cd16.firebaseapp.com",
-  projectId: "shops-list-4cd16",
-  storageBucket: "shops-list-4cd16.firebasestorage.app",
-  messagingSenderId: "879076902571",
-  appId: "1:879076902571:web:06e363caeb74791a3c99ee"
+  apiKey: "AIzaSyCZrGcdzDLY_mVHA00t-cTJh1z_wVfYgJY",
+  authDomain: "apps-1e1b9.firebaseapp.com",
+  projectId: "apps-1e1b9",
+  storageBucket: "apps-1e1b9.firebasestorage.app",
+  messagingSenderId: "753157803260",
+  appId: "1:753157803260:web:b8d0d222aa0736e3291b79"
 };
 
 let app = null, firestore = null, auth = null;
